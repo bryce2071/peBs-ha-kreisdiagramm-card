@@ -18,12 +18,12 @@
  *     name: Netz                              # optional
  *     color: "#488fc2"                        # optional
  *
- * Quelle: https://github.com/bryce2071/peBs-kreisdiagramm-card (MIT-Lizenz)
+ * Quelle: https://github.com/bryce2071/peBs-ha-kreisdiagramm-card (MIT-Lizenz)
  */
 (() => {
   const TAG = "kreisdiagramm-card";
   const EDITOR_TAG = `${TAG}-editor`;
-  const VERSION = "1.4.2";
+  const VERSION = "1.4.3";
   if (customElements.get(TAG)) return;
 
   const PALETTE = ["#488fc2", "#ff9800", "#4db6ac", "#8353d1", "#f06292", "#9ccc65", "#ffca28", "#78909c"];
